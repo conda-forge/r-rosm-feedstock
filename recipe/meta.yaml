@@ -3,7 +3,7 @@
 
 package:
   name: r-rosm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 61e302e103895540f46aef3b033894bfa117a368868aad2c7a4878039cc5a7b2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
